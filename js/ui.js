@@ -31,6 +31,10 @@ export const mostrarPersonajes = (personajes) => {
         const especie = document.createElement("p")
         especie.textContent = `Especie: ${personaje.species}`
 
+        const estrellita = document.createElement("span")
+        estrellita.textContent = `☆`
+        estrellita.classList.add("estrellita")
+
         informacion.appendChild(nombre)
         informacion.appendChild(estado)
         informacion.appendChild(especie)
@@ -38,7 +42,10 @@ export const mostrarPersonajes = (personajes) => {
         tarjeta.appendChild(imagen)
         tarjeta.appendChild(informacion)
 
+        tarjeta.appendChild(estrellita)
+
         contenedor.appendChild(tarjeta)
+
         
     });
 }

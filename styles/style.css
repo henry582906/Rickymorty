@@ -64,6 +64,7 @@ button {
     background-color: #3c3e44;
     border-radius: 10px;
     overflow: hidden;
+    position: relative;
 }
 
 .tarjeta img {
@@ -100,3 +101,19 @@ button {
         grid-template-columns: 1fr;
     }
 }
+
+.estrellita{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    bottom: 90%;
+    left: 86%;
+    padding: 10px;
+    background-color: rgba(15, 23, 42, 0.72);
+    border-radius: 50%;
+    width: 33px;
+    height: 33px;
+    cursor: pointer;
+}
+
